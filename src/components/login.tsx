@@ -1,16 +1,16 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 import {
-  View,
+  Alert,
+  KeyboardAvoidingView,
+  Platform,
+  SafeAreaView,
+  ScrollView,
+  StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
-  SafeAreaView,
-  KeyboardAvoidingView,
-  Platform,
-  ScrollView,
-  Alert,
+  View,
 } from "react-native";
 // import { Ionicons } from "@expo/vector-icons";
 
@@ -47,7 +47,7 @@ export default function LoginScreen() {
               </View>
             </View>
 
-            <Text style={styles.title}>Welcome Back!</Text>
+            <Text style={styles.title}>Prasyst Welcome Back!</Text>
             <Text style={styles.subtitle}>
               Login to continue to your account
             </Text>
